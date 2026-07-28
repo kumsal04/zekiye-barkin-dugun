@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f4eb" /><title>Anılarınızı paylaşın | Zekiye & Barkın</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <a class="back-link" href="index.html">← Ana sayfa</a>
+      <section class="card upload-card" aria-labelledby="upload-title">
+        <p class="eyebrow">ZEKIYE &amp; BARKIN</p>
+        <h1 id="upload-title">Anılarınızı paylaşın</h1>
+        <p class="subtext">Çektiğiniz fotoğraf ve videolar bu özel günü yeniden yaşamamıza yardımcı olacak. Teşekkür ederiz. ♡</p>
+        <form id="upload-form" novalidate>
+          <label for="uploader-name">İsminiz <span>(isteğe bağlı)</span></label>
+          <input id="uploader-name" name="uploaderName" maxlength="50" autocomplete="name" placeholder="Örn. Ayşe" />
+          <input id="file-input" name="files" type="file" accept="image/*,video/*" multiple hidden />
+          <label id="drop-zone" class="drop-zone" for="file-input">
+            <span class="upload-icon">↑</span><strong>Fotoğraf veya video seçin</strong>
+            <span>Birden fazla dosya seçebilirsiniz</span>
+          </label>
+          <p id="file-summary" class="file-summary" aria-live="polite"></p>
+          <p class="file-note">Lütfen yalnızca düğünle ilgili içerikler yükleyin. Büyük videoların yüklenmesi Wi‑Fi ile daha rahat olur.</p>
+          <div id="progress-list" class="progress-list" aria-live="polite"></div>
+          <p id="form-message" class="form-message" role="alert"></p>
+          <button id="submit-button" class="button" type="submit" disabled>Yüklemeyi başlat <span>→</span></button>
+        </form>
+      </section>
+    </main>
+    <script type="module" src="js/upload.js"></script>
+  </body>
+</html>
